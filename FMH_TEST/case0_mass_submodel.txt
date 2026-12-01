@@ -1,0 +1,5 @@
+Submodel, Substrate, Insulation Mass, kg
+  MAIN 0.02700 0.
+Total: 0.02700 0.
+
+Total Mass = 0.027000 kg

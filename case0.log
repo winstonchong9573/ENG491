@@ -1,0 +1,55 @@
+[ AutoCAD - Tue Dec 01 09:18:05 2026  ]----------------------------------------
+No duplicate nodes or insulation nodalization warnings found
+
+Calculating Sinda data
+ContactorData\Warnings_MAIN_377.txt contains warnings
+ContactorData\Warnings_MAIN_377.txt contains 1 invalid edge contact warnings with 6.0 numerical change.
+
+
+Thermal Desktop 6.0 release numerical change:
+This model contains edge contactor from edges that are not defined.
+For example, a disk that is 360 degrees cannot have contact along the GMIN or GMAX edge.
+Before 6.0, calculations from this edge were calculated, and in 6.0, they have been removed.
+To get rid of this message, edit the contactor edges selected for this objects, and deselect all that are Not Used
+    The following edge contactors and surfaces meet this criteria:
+        Edge Contactor[MAIN][0]::377    Disk[MAIN]::2B0
+Calculating Thermal Analyzer Input took 0.34 sec
+
+Outputting Sinda data
+Outputting data for submodel GLOBAL...
+Outputting data for submodel GLOBAL_INIT...
+Outputting data for submodel MAIN...
+Outputting data for submodel SPACE...
+    Number of nodes:      156
+    Number of conductors: 342
+    
+Total Nodal Mass = 4757.639788 kg
+
+
+*** RADCAD RAYTRACE RADK RUN START for database BASE-RcOptics.rck
+Database already exists, checking to see if the model has changed...
+Restart was successful. No calculations were performed.
+    155 calculation nodes
+    5969 radks were output, 5674 radks were filtered out
+    0 nodes(0%) have bij sum + bij inactive < .9
+    25000 average number of rays per node shot
+     
+    No overlapping surfaces greater than 10.0% found in BASE
+
+
+*** RADCAD RAYTRACE HEATING RATES RUN START for database BASE-orbit1-RcOptics.rch
+Database already exists, checking to see if the model has changed...
+Using black optical props for FMH heating
+Restart was successful. No calculations were performed.
+
+*** Running Sinda model named C:\Users\flami\Downloads\ENG491\case0.inp
+Successful completion of processor
+From C:\Users\flami\Downloads\ENG491\messages_case0.log
+     TIMEN  =    1645.988      *** WARNING *** INACCURATE WITH TIME STEP = 0.1*CSGMIN: LOWER DTIMEH OR DTMPCA
+     TIMEN  =    1645.988      MODEL: MAIN  DIFF NODE        13
+     TIMEN  =    2123.856      *** WARNING *** INACCURATE WITH CURRENT TIME STEP: LOWER DTIMEH OR DTMPCA
+     TIMEN  =    2123.856      MODEL: MAIN  DIFF NODE        14
+     TIMEN  =    5309.640      The ASTAP execution time is:    1.19032789999619       seconds
+Time to run Sinda = 5.51 sec
+
+Case Set Solved::Elapsed time = 6.55 sec

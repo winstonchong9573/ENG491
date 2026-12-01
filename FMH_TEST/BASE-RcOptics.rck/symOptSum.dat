@@ -1,0 +1,39 @@
+C    DWG name:      FMH_TEST.dwg
+C    Thermophysical Property Database: TdThermo.tdp
+C    Optical Property Database:        RcOptics.rco
+C    Computer name: WINSTONG14
+C    User name:     flami
+C    Symbol Names, Evaluated values, Input Strings, Comments
+C    hrBetaAngle          0.            0
+C    hrEccen              0.            0
+C    hrIllum              0.            0
+C    hrMeanAnom           360.          360
+C    hrPeriod             5431.18       5431.18              Always in current user units. If programming, use hrPeri...
+C    hrPeriodSec          5431.18       5431.18
+C    hrPlanetX            0.            0
+C    hrPlanetY            0.            0
+C    hrPlanetZ            1.            1
+C    hrPos                14.           14
+C    hrShadowEntry        107.2415      1.072415093995e+02  
+C    hrShadowExit         252.7585      2.527584906007e+02  
+C    hrSpeed              7.72576       7.72576
+C    hrSubSolarMeanAnom   6.113030e-12  6.11303e-12          -180 to 180
+C    hrSubSolarTrueAnom   6.113030e-12  6.11303e-12          -180 to 180
+C    hrSunX               2.126306e-13  2.126305939706e-13  
+C    hrSunY               0.            0
+C    hrSunZ               -1.           -1
+C    hrTime               5431.18       5431.18              Always in current user units. If programming, use hrTime...
+C    hrTimeSec            5431.18       5431.18
+C    hrTimeShadowEntry    1617.91       1617.91
+C    hrTimeShadowEntrySec 1617.91       1617.91
+C    hrTimeShadowExit     3813.27       3813.27
+C    hrTimeShadowExitSec  3813.27       3813.27
+C    hrTrueAnom           360.          360
+C    hrVelocityX          1.            1
+C    hrVelocityY          0.            0
+C    hrVelocityZ          0.            0
+C
+C Optical Properties Used:
+C PROPERTY NAME                   EMISS ALPHA IR TRANS SOL TRANS IR TSPEC SOL TSPEC IR REFL SPEC SOL REFL SPEC
+C Black Anodized Aluminum 6061-T6 0.85  0.88                                                     
+C

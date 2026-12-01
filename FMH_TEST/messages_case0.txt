@@ -1,0 +1,629 @@
+Current Patch Level = 1
+Version = 25.1 Intel Fortran
+
+Microsoft (R) Incremental Linker Version 14.51.36257.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+-out:astap.exe 
+-map:astap.map 
+-debug 
+-pdb:astap.pdb 
+-subsystem:console 
+-incremental:no 
+-defaultlib:libiomp5md.lib 
+-nodefaultlib:vcomp.lib 
+-nodefaultlib:vcompd.lib 
+"/LIBPATH:C:\Program Files\ANSYS Inc\v251\CRTech\SindaFluint\lib" 
+fluintreasonmgr.lib 
+sfsavexreader.lib 
+savexwriter.lib 
+FMI_Client.lib 
+SFUtils.lib 
+procesCur16.lib 
+ProcessModulesDll_16.lib 
+ProcessorCGlobals_16.lib 
+utilityCur_16.lib 
+amg_16.lib 
+"amg_16_interface.lib " 
+tdsubproc.lib 
+statwin.lib 
+sfmatlab.lib 
+LVCompartment.lib 
+SaveSetWriter.lib 
+multicalc16.lib 
+sindaprepro.lib 
+/STACK:100000000 
+/MAP 
+/MANIFEST 
+astap.obj 
+userLogic.obj 
+fluintreasonmgr.lib 
+sfsavexreader.lib 
+savexwriter.lib 
+FMI_Client.lib 
+SFUtils.lib 
+procesCur16.lib 
+ProcessModulesDll_16.lib 
+ProcessorCGlobals_16.lib 
+utilityCur_16.lib 
+amg_16.lib 
+"amg_16_interface.lib " 
+tdsubproc.lib 
+statwin.lib 
+sfmatlab.lib 
+LVCompartment.lib 
+SaveSetWriter.lib 
+multicalc16.lib 
+sindaprepro.lib 
+procesCur16.lib(inital.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(inital.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(readin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(readin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(POUTPUT.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(POUTPUT.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(DBIface.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(DBIface.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(shutdn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(shutdn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(abnorm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(abnorm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(initsavex.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(initsavex.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(initcsr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(initcsr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gvtemp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gvtemp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cvtemp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cvtemp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(qvtime.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(qvtime.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gvtime.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gvtime.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cvtime.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cvtime.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(build.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(build.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fwdbck.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fwdbck.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tprint.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tprint.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(save.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(save.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(flotsm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(flotsm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(matsin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(matsin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(BINARY_READER.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(BINARY_READER.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(loadq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(loadq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(outlog.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(outlog.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(MKDIRNAM.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(MKDIRNAM.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(blkdat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(blkdat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(timer.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(timer.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(storestuff.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(storestuff.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(supportp.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(supportp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(aaaaaa.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(aaaaaa.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(readsizes.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(readsizes.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(settdinfo.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(settdinfo.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cmprtinit.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cmprtinit.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(clearfcc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(clearfcc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cleardbc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cleardbc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdopt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdopt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(bannp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(bannp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdarry.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdarry.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdcary.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdcary.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rduser.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rduser.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdcntr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdcntr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdnamc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdnamc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdndar.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdndar.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdqvtm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdqvtm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(readg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(readg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdnvc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdnvc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdnvg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdnvg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdprop.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdprop.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdmix.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdmix.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdflow.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdflow.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdtary.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdtary.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(setpointers.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(setpointers.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdregr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdregr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdsolv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdsolv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(deregc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(deregc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(upreg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(upreg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(reregc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(reregc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ckftax.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ckftax.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(docdf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(docdf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(macpat_as.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(macpat_as.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdtdunits.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdtdunits.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(check_FF_mac.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(check_FF_mac.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lvcupdate.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lvcupdate.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(OPERATIONS_CV.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(OPERATIONS_CV.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(OPERATIONS_GVT.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(OPERATIONS_GVT.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(OPERATIONS_GV.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(OPERATIONS_GV.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(saveRoutines.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(saveRoutines.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(setupomp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(setupomp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(td_oper_calls.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(td_oper_calls.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(timelist.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(timelist.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(FMI.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(FMI.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sizetab.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sizetab.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(initmatlab.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(initmatlab.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(FreeProps.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(FreeProps.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(savex_helpers.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(savex_helpers.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(toplin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(toplin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rtof.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rtof.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(absrel.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(absrel.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(hnqcal.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(hnqcal.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mdltrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mdltrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(d2deg1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(d2deg1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(d1deg1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(d1deg1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(itrns.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(itrns.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(d1m1wm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(d1m1wm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(d11mdt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(d11mdt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dt11mc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dt11mc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(d11mda.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(d11mda.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(da11mc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(da11mc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gvcyc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gvcyc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(GETGNUM.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(GETGNUM.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mkpcs.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mkpcs.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zero.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zero.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(getgpt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(getgpt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(s2tinits.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(s2tinits.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dpcs.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dpcs.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(optthread.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(optthread.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(td_cosolve_start.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(td_cosolve_start.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(relabs.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(relabs.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chktwl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chktwl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cktwlp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cktwlp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(relhtrj.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(relhtrj.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(userpump1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(userpump1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(hrnew.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(hrnew.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chkfwd.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chkfwd.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(inifwd.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(inifwd.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gvtime2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gvtime2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chk0c.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chk0c.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(resetq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(resetq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ccprnt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ccprnt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(bnchk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(bnchk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ftor.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ftor.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rstcon.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rstcon.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(getstp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(getstp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(diffeqdt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(diffeqdt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(arraydt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(arraydt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(anticm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(anticm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(oldnode.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(oldnode.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(getime.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(getime.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(pass1d.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(pass1d.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(passnd.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(passnd.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(archk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(archk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(itrnod.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(itrnod.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ckdcls.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ckdcls.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ckacls.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ckacls.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cvar2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cvar2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(modout.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(modout.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(check_conv_cyclic.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(check_conv_cyclic.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(update_cyclic.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(update_cyclic.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(revwrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(revwrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fbechk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fbechk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cvtemp2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cvtemp2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gvtemp2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gvtemp2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(outcrt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(outcrt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(extrap.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(extrap.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(init_cyclic.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(init_cyclic.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chgreg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chgreg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nysmp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nysmp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(crtprn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(crtprn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(temprn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(temprn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(savn1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(savn1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(restar.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(restar.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdrsi.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdrsi.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chgregnum.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chgregnum.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(save_old.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(save_old.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rearg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rearg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cindex.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cindex.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(copytrsp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(copytrsp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sinupk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sinupk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(savex.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(savex.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(locspe.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(locspe.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sumlmp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sumlmp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zerod.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zerod.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lookupTableControlMod.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lookupTableControlMod.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(TEMP_PREP.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(TEMP_PREP.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(CondcProc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(CondcProc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(filln.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(filln.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(filln2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(filln2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zeroi.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zeroi.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(usrfil.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(usrfil.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ndrv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ndrv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nroc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nroc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cdrv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cdrv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(updatn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(updatn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ysmpal.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ysmpal.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(odrv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(odrv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ysmpss.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ysmpss.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(doinclude.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(doinclude.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(intcvr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(intcvr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(crytrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(crytrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ucatrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ucatrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(d1d1da.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(d1d1da.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dynamichash.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(dynamichash.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(avlins.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(avlins.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(avlfind.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(avlfind.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(chvwrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chvwrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(modnoc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(modnoc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(spid.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(spid.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chglmp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chglmp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chgvol.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chgvol.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dynptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dynptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(foutmsg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(foutmsg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(csupport.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(csupport.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(calexp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(calexp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nodtrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nodtrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(modtrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(modtrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(arytrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(arytrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(numtrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(numtrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(relmat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(relmat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(qflowholder.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(qflowholder.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(addcoef.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(addcoef.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(goodnd.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(goodnd.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(resetcfacs.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(resetcfacs.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tsink.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tsink.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(verchk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(verchk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(AddFluid.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(AddFluid.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(intgcp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(intgcp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(udflim.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(udflim.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vps.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vps.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vts.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vts.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vhform.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vhform.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtmin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtmin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vpmin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vpmin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vpgmax.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vpgmax.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtgmax.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtgmax.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vsv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vsv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vh.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vh.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcpv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcpv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vhliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vhliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcpf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcpf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtlmax.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtlmax.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(udflm2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(udflm2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vps9.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vps9.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(setsat9.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(setsat9.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(satgas.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(satgas.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(setsat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(setsat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(intfld.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(intfld.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(hencon.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(hencon.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdfmod.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdfmod.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdtank.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdtank.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdjunc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdjunc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdplen.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdplen.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(macsortl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(macsortl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdtube.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdtube.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdcnct.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdcnct.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(macsortk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(macsortk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rddevi.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rddevi.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdtie.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdtie.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdiface.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdiface.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdftie.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdftie.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cglrat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cglrat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cgtrat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cgtrat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(setary.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(setary.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(registers.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(registers.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(initrg.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(initrg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(chkseed.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chkseed.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cusreg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cusreg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chktwn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chktwn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(uptifq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(uptifq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(numpat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(numpat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(loc_front.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(loc_front.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(heatpipe.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(heatpipe.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(warn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(warn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lmpmap.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lmpmap.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nodmap.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nodmap.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(contrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(contrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(verror.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(verror.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dp2sp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dp2sp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dosums.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dosums.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(addtiq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(addtiq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(aerror.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(aerror.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(artrnt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(artrnt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gttval.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gttval.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(conrw.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(conrw.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(conred.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(conred.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nodtyp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nodtyp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ntran.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(ntran.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(cktwnl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cktwnl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(twlpth.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(twlpth.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(twltie.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(twltie.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(twlfti.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(twlfti.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(iscompliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(iscompliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(forentpump.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(forentpump.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(hsuc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(hsuc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(xsuc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(xsuc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dsuc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dsuc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(enturb.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(enturb.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(pumpunits.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(pumpunits.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vsosf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vsosf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vsos.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vsos.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vrgas.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vrgas.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(realstag.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(realstag.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(loadmc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(loadmc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(loadmc_suc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(loadmc_suc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(getcrttp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(getcrttp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(bodyf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(bodyf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(csgmdm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(csgmdm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(istwoph.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(istwoph.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(anticl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(anticl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(twin_attached.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(twin_attached.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(isreg1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(isreg1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(addtua.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(addtua.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dosum1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dosum1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(getemp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(getemp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dosum2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dosum2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chksum.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chksum.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chkq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chkq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(getempu.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(getempu.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(addtie.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(addtie.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fravg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fravg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(upth.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(upth.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(restarx.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(restarx.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(restar_old.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(restar_old.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fluidic_old.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fluidic_old.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(copytr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(copytr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(savrnm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(savrnm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(savuca.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(savuca.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(savregexp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(savregexp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(locmod.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(locmod.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(csuc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(csuc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(xltwin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(xltwin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(LookupTable.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(LookupTable.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fitros.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fitros.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fitrosd.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fitrosd.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fitros2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fitros2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fitros2d.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fitros2d.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nsf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nsf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nns.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nns.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nnf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nnf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nsfc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nsfc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nnfc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nnfc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nnsc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nnsc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(drchk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(drchk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ysmpas.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ysmpas.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ysmpak.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ysmpak.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ysmpws.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ysmpws.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mfltrn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mfltrn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cdprc1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cdprc1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(newtre.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(newtre.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(celloc.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(celloc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(warna.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(warna.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lumpno.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lumpno.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vpmin1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vpmin1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(isallgas.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(isallgas.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vpgmax1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vpgmax1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtmin1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtmin1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtgmax1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtgmax1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtlmax1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtlmax1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(isneverliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(isneverliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(slumpl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(slumpl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(slump.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(slump.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vpcrit.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vpcrit.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vmolwpt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vmolwpt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(intlmp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(intlmp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(locsp2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(locsp2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(intfti.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(intfti.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ftiptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ftiptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(intifc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(intifc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ifcptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ifcptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chgexp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chgexp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sorptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sorptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(intpat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(intpat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(patptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(patptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nodptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(nodptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lmpptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lmpptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(inttie.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(inttie.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tieptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tieptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cndptr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cndptr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(calreg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(calreg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(nodeTree.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(nodeTree.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(arraytree.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(arraytree.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(addti3.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(addti3.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(hints.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(hints.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ufalim.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ufalim.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(userdf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(userdf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zps.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zps.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(plog.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(plog.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fnext2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fnext2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zts.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zts.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ztmin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ztmin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zpgmax.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zpgmax.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ztgmax.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ztgmax.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(curoot.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(curoot.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zsv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zsv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(hint.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(hint.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zh.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zh.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fpval.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fpval.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcpz.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcpz.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zcpv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zcpv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(errlmp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(errlmp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zhliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zhliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vdlt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vdlt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(getcrt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(getcrt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vhfg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vhfg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vdl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vdl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vuliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vuliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zcpf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zcpf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ztlmax.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ztlmax.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(satchk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(satchk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(entchk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(entchk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(matinv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(matinv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lstsqu.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lstsqu.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mcinit.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mcinit.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sginit.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sginit.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(locsup.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(locsup.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(flulnk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(flulnk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(aslnk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(aslnk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(recsuc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(recsuc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tielnk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tielnk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cglcal.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cglcal.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cgtcal.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cgtcal.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ranpk2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ranpk2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ranpk1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ranpk1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chtwns.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chtwns.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tiefq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tiefq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(move_front.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(move_front.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(errctl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(errctl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(itrflo.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(itrflo.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gpos.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gpos.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(itrqmp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(itrqmp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(conductorTree.obj) : warning LNK4099: PDB 'vc143.pdb' was not found with 'procesCur16.lib(conductorTree.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc143.pdb'; linking object as if no debug info
+procesCur16.lib(delrsn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(delrsn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chk_ffpass.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chk_ffpass.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ffpass.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ffpass.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(split.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(split.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(stank.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(stank.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(upxmer.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(upxmer.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(movpth.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(movpth.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(up_ports.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(up_ports.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(movtie.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(movtie.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(movfti.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(movfti.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(istm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(istm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(aspsuc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(aspsuc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(xdivvy.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(xdivvy.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sucstn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sucstn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vs.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vs.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vsliqc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vsliqc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vqualh.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vqualh.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtav2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtav2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(stathp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(stathp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mgasph.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mgasph.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mgasps.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mgasps.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vquals.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vquals.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtav1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtav1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fnext.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fnext.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vtliqsc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vtliqsc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcompf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcompf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vdlc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vdlc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zsosf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zsosf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zsos.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zsos.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(csucg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(csucg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(csucl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(csucl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zgtcrt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zgtcrt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dltwin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dltwin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(spinf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(spinf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(axden.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(axden.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vst.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vst.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(stratp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(stratp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dosum3.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dosum3.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(updats.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(updats.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(outemp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(outemp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(rdrnm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(rdrnm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(realoct.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(realoct.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(realocf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(realocf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(cdprca.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(cdprca.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mgaspt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mgaspt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(onespe.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(onespe.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(clwarner.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(clwarner.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vmolw.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vmolw.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(numfti.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(numfti.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(numifc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(numifc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lookcv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lookcv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tienum.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tienum.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lookgv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lookgv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vwarn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vwarn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(bin2sr.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(bin2sr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mixlimmes.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mixlimmes.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zhfg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zhfg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zdl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zdl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vdpdtt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vdpdtt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vmisc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vmisc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vdlmix.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vdlmix.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zuliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zuliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vuliqc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vuliqc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcpf2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcpf2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(simeqn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(simeqn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(lists.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(lists.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcondv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcondv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcondfc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcondfc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gasrat.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gasrat.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dlab.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dlab.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(heff.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(heff.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dvimix.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dvimix.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ermsg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ermsg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(twaavg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(twaavg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(slipv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(slipv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(notwin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(notwin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(gohomo.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(gohomo.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(flohed.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(flohed.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(settyp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(settyp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(qhead.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(qhead.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sumgs.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sumgs.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(paths.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(paths.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(finds.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(finds.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fnextd.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fnextd.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tryvdw.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tryvdw.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(statur.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(statur.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mgasur.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mgasur.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(adivvy.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(adivvy.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(chtwnl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(chtwnl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(quala.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(quala.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(alpha.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(alpha.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sints.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sints.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(sint.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(sint.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zs.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zs.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vsliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vsliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ztliq.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ztliq.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vdw_spndl.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vdw_spndl.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tfromc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tfromc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zqualh.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zqualh.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ztav2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ztav2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcpv2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcpv2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(x8dis.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(x8dis.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(xfupdt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(xfupdt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mghist.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mghist.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mphxg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mphxg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mpsxg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mpsxg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zquals.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zquals.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(ztav1.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(ztav1.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tents.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tents.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tent.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tent.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(faster.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(faster.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zdlc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zdlc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(twnavg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(twnavg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zst.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zst.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(jnclim.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(jnclim.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zdpdtt.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zdpdtt.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vwsrk.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vwsrk.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vvstar.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vvstar.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zcondv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zcondv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zcondf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zcondf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vcondf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vcondf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vviscv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vviscv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vviscfc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vviscfc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vphi.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vphi.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vvnb.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vvnb.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vhen.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vhen.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(dvab.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(dvab.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(erfin.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(erfin.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tlooks.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tlooks.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(tlook.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(tlook.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(fasti2.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(fasti2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mgaspu.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mgaspu.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(jnlimp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(jnlimp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(jnlimh.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(jnlimh.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zviscv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zviscv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(zviscf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(zviscf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vviscf.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vviscf.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(vdifv.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(vdifv.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+procesCur16.lib(mpuxg.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'procesCur16.lib(mpuxg.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(serchn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(serchn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(initis.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(initis.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(mkfnam.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(mkfnam.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(lastc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(lastc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(strcpy.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(strcpy.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(qsort.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(qsort.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(strcmp.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(strcmp.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(firstc.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(firstc.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(upchar.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(upchar.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(namins.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(namins.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(isalph.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(isalph.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(isspac.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(isspac.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(isnum.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(isnum.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(RegEx2.obj) : warning LNK4099: PDB 'util_libvs10_16.pdb' was not found with 'utilityCur_16.lib(RegEx2.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\util_libvs10_16.pdb'; linking object as if no debug info
+utilityCur_16.lib(intser.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(intser.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(isalnm.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(isalnm.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(isspec.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(isspec.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(getokn.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(getokn.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(isoper.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(isoper.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(getnum.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(getnum.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(chrtyp_mod.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(chrtyp_mod.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(cupstr.obj) : warning LNK4099: PDB 'util_libvs10_16.pdb' was not found with 'utilityCur_16.lib(cupstr.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\util_libvs10_16.pdb'; linking object as if no debug info
+utilityCur_16.lib(ininam.obj) : warning LNK4099: PDB 'vc170.pdb' was not found with 'utilityCur_16.lib(ininam.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\vc170.pdb'; linking object as if no debug info
+utilityCur_16.lib(cgetnum.obj) : warning LNK4099: PDB 'util_libvs10_16.pdb' was not found with 'utilityCur_16.lib(cgetnum.obj)' or at 'C:\Users\flami\Downloads\ENG491\case0.inp_sw\util_libvs10_16.pdb'; linking object as if no debug info
+   Creating library astap.lib and object astap.exp
+Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2026.1.1 Build 20260724
+Copyright (C) 1985-2026 Intel Corporation. All rights reserved.
+
+ifx  astap.for userLogic.for /warn:declarations /warn:truncated_source /Qopenmp /fpe:0 /real-size:64 /integer-size:64 /names:lowercase /iface:cref "/I:C:\Program Files\ANSYS Inc\v251\CRTech\SindaFluint\mod\Current" /MD /iface:mixed_str_len_arg "/include:C:\Program Files\ANSYS Inc\v251\CRTech\SindaFluint\lib" /assume:byterecl /extend-source:132 -O3 /traceback /INCREMENTAL:NO
+ifx: command line remark #10148: option '/link' not supported
+ifx: command line warning #10006: ignoring unknown option '/LIBPATH:C:\Program Files\ANSYS Inc\v251\CRTech\SindaFluint\lib'
+ifx: command line warning #10161: unrecognized source type 'amg_16_interface.lib '; object file assumed
+ifx: command line warning #10006: ignoring unknown option '/STACK:100000000'
+ifx: command line warning #10006: ignoring unknown option '/MANIFEST'

@@ -1,0 +1,9 @@
+Total connected Length = 37.69911 .vs. Total = 37.69911
+
+
+Thermal Desktop 6.0 release numerical change:
+This model contains edge contactor from edges that are not defined.
+For example, a disk that is 360 degrees cannot have contact along the GMIN or GMAX edge.
+Before 6.0, calculations from this edge were calculated, and in 6.0, they have been removed.
+To get rid of this message, edit the contactor edges selected for this objects, and deselect all that are Not Used
+Min Radius: Disk[MAIN]::2B0
