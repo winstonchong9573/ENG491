@@ -85,7 +85,7 @@ TRUE_ANOMALY_AT_EPOCH_DEG = 0.0
 # None = one calculated orbital period
 DURATION_S = None
 
-STEP_S = 10.0
+STEP_S = 60.0
 
 
 # ============================================================
